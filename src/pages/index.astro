@@ -1,0 +1,214 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import '../styles/global.css';
+import ArtifactGallery from '../components/ArtifactGallery.astro';
+import RoadmapBoard from '../components/RoadmapBoard.astro';
+import SearchIndex from '../components/SearchIndex.astro';
+import AgentSiteAtlas from '../components/AgentSiteAtlas.astro';
+import AgentRunLedger from '../components/AgentRunLedger.astro';
+import FeatureRequestInbox from '../components/FeatureRequestInbox.astro';
+import ChiefOfStaffBriefing from '../components/ChiefOfStaffBriefing.astro';
+---
+<BaseLayout title="Primary Surface Layout" description="A static AgentSite layout proof that keeps the primary functional module first and collapses secondary modules.">
+  <main>
+    <section class="hero cockpit-shell" id="top">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Primary Surface Layout home"><span class="brand-mark">P</span><span>Primary Surface Layout</span></a>
+        <div class="nav-links"><a href="#context">Context</a><a href="#panels">Panels</a><a href="#proof">Proof</a><a href="#boundaries">Boundaries</a></div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Static AgentSite · product-cockpit recipe · no-payment mode</p>
+          <h1>A primary-first layout for dense AgentSite control pages</h1>
+          <p class="hero-lede">The page keeps the chief-of-staff briefing as the main decision surface and folds supporting modules into accessible secondary panels.</p>
+          <p class="workflow-lede">The page explains the user-facing workflow first, then gives reviewers the operating context, repo-local proof, and approval boundaries needed to evaluate the next step safely.</p>
+          <div class="hero-actions"><a class="button primary" href="#briefing">Review primary briefing</a><a class="button secondary" href="https://github.com/castiliad/agentsite-primary-surface-generated-20260516023626">View source</a></div>
+        </div>
+
+        <aside class="cockpit-card hero-panel" aria-label="Primary Surface Layout static cockpit summary">
+          <div class="panel-header"><span class="pulse-dot" aria-hidden="true"></span><strong>agentsite / status</strong></div>
+          <div class="status-stack"><div><span>Delivery</span><strong>Static GitHub Pages delivery</strong></div>
+<div><span>QA</span><strong>Primary functional module appears before supporting modules</strong></div>
+<div><span>Guardrails</span><strong>Repo-local QA scripts validate primary-surface layout</strong></div>
+<div><span>Mode</span><strong>Payment disabled / no-payment mode</strong></div></div>
+          <p class="panel-note">Static-safe presentation only: no analytics, payments, backend, authentication, live telemetry, fake metrics, customer logos, or quoted endorsements.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section split-section" id="context">
+      <div>
+        <div class="section-kicker">Operating context</div>
+        <h2>What decision this page helps visitors make</h2>
+      </div>
+      <div>
+        <p>A static AgentSite layout proof that keeps the primary functional module first and collapses secondary modules.</p>
+        <p>Create a static GitHub Pages site that demonstrates a primary-surface layout for dense AgentSite compositions. The chief-of-staff briefing should appear first after the hero, while supporting modules such as requests, runs, atlas, search, roadmap, and artifacts remain available as collapsible secondary sections. It must not add live monitoring, private tickets, raw chats, auth, analytics, persistence claims, telemetry, or a database.</p>
+      </div>
+    </section>
+
+    <ChiefOfStaffBriefing />
+
+    <section class="section evidence-strip" id="evidence-strip" aria-label="Copy evidence strip">
+      <div class="evidence-strip-heading">
+        <div class="section-kicker">Copy evidence strip</div>
+        <h2>Every strong line gets paired with a verifiable artifact.</h2>
+      </div>
+      <div class="evidence-strip-track">
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 01</span>
+          <h3>Static GitHub Pages delivery</h3>
+          <p><strong>Evidence:</strong> Layout recipe — .agent/recipes/primary-surface-layout documents primary-first composition rules.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 02</span>
+          <h3>Primary functional module appears before supporting modules</h3>
+          <p><strong>Evidence:</strong> Layout check — scripts/check-layout.mjs validates primary module placement and secondary module wrappers.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 03</span>
+          <h3>Repo-local QA scripts validate primary-surface layout</h3>
+          <p><strong>Evidence:</strong> Primary briefing — src/components/ChiefOfStaffBriefing.astro renders first while secondary modules remain available.</p>
+        </article>
+
+        <article class="evidence-strip-card">
+          <span class="evidence-strip-label">Claim 04</span>
+          <h3>Payment disabled / no-payment mode</h3>
+          <p><strong>Evidence:</strong> Layout recipe — .agent/recipes/primary-surface-layout documents primary-first composition rules.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section secondary-modules" id="secondary-modules" data-primary-surface="briefing" aria-labelledby="secondary-modules-title">
+      <div class="secondary-modules-heading"><div class="section-kicker">Supporting modules</div><h2 id="secondary-modules-title">Secondary surfaces stay available without burying the primary task.</h2></div>
+      <div class="secondary-module-stack">
+      <details class="secondary-module" data-secondary-module data-module-id="requests">
+        <summary><span>Feature request inbox</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <FeatureRequestInbox />
+        </div>
+      </details>
+
+      <details class="secondary-module" data-secondary-module data-module-id="runs">
+        <summary><span>Agent run ledger</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <AgentRunLedger />
+        </div>
+      </details>
+
+      <details class="secondary-module" data-secondary-module data-module-id="atlas">
+        <summary><span>AgentSite Atlas</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <AgentSiteAtlas />
+        </div>
+      </details>
+
+      <details class="secondary-module" data-secondary-module data-module-id="search">
+        <summary><span>Search index</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <SearchIndex />
+        </div>
+      </details>
+
+      <details class="secondary-module" data-secondary-module data-module-id="roadmap">
+        <summary><span>Roadmap board</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <RoadmapBoard />
+        </div>
+      </details>
+
+      <details class="secondary-module" data-secondary-module data-module-id="artifacts">
+        <summary><span>Artifact gallery</span><small>Open supporting surface</small></summary>
+        <div class="secondary-module-body">
+
+    <ArtifactGallery />
+        </div>
+      </details>
+      </div>
+    </section>
+
+    <section class="section audience" id="audience">
+      <div class="section-kicker">Audience named in the brief</div>
+      <h2>Built for the people who need the workflow explained clearly.</h2>
+      <ul><li>AgentSite maintainers</li>
+<li>Autonomous orchestrators</li>
+<li>Technical reviewers evaluating dense static control pages</li></ul>
+    </section>
+
+    <section class="section cockpit-grid-section" id="panels">
+      <div class="section-heading">
+        <div class="section-kicker">Cockpit panels</div>
+        <h2>Status, workflow, proof, and constraints in one scan.</h2>
+      </div>
+      <div class="cockpit-grid">
+        <article class="cockpit-card">
+          <span class="card-label">01 · Primary</span>
+          <h3>Primary modules should not be buried</h3>
+          <p>The selected surface appears before secondary modules so the page starts with the user&#39;s actual task.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">02 · Support</span>
+          <h3>Supporting surfaces stay reachable</h3>
+          <p>Secondary modules remain accessible through semantic collapsible sections instead of expanding the whole page by default.</p>
+        </article>
+
+        <article class="cockpit-card">
+          <span class="card-label">03 · Boundaries</span>
+          <h3>Collapsing is layout, not data behavior</h3>
+          <p>The layout does not add persistence, auth, analytics, live sync, telemetry, private data, or database behavior.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section artifact-section" id="proof">
+      <div class="section-heading">
+        <div class="section-kicker">Proof artifacts</div>
+        <h2>Evidence a future maintainer can verify.</h2>
+      </div>
+      <div class="artifact-grid">
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Layout recipe</h3>
+          <p>.agent/recipes/primary-surface-layout documents primary-first composition rules.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Layout check</h3>
+          <p>scripts/check-layout.mjs validates primary module placement and secondary module wrappers.</p>
+        </article>
+
+        <article>
+          <span class="artifact-path">Repo-verifiable artifact</span>
+          <h3>Primary briefing</h3>
+          <p>src/components/ChiefOfStaffBriefing.astro renders first while secondary modules remain available.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section boundary-section" id="boundaries">
+      <div class="section-kicker">Boundaries</div>
+      <h2>What is not claimed here.</h2>
+      <div class="boundary-list"><p><strong>Not claimed:</strong> fake customer endorsements.</p>
+<p><strong>Not claimed:</strong> fake metrics.</p>
+<p><strong>Not claimed:</strong> unsupported guarantees.</p>
+<p><strong>Approval required:</strong> Adding analytics, cookies, tracking pixels, or third-party forms.</p>
+<p><strong>Approval required:</strong> Adding payment links or enabling payment mode.</p>
+<p><strong>Approval required:</strong> Hiding approval boundaries, no-payment mode, or public-safety caveats.</p></div>
+    </section>
+
+    <section class="section cta" id="cta">
+      <div><div class="section-kicker">Safe next step</div><h2>Review primary briefing</h2><p>Use the cockpit panels, repository contracts, and QA commands before changing claims, scope, payments, analytics, or deployment settings.</p></div>
+      <a class="button primary" href="#briefing">Review primary briefing</a>
+    </section>
+  </main>
+</BaseLayout>
